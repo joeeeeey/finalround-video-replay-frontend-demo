@@ -1,0 +1,10 @@
+# Node/JS
+node_modules/
+dist/
+build/
+.parcel-cache/
+.cache/
+
+# OS
+.DS_Store
+

@@ -1,0 +1,37 @@
+:root {
+  --bg: #0b0d10;
+  --fg: #e6e9ef;
+  --muted: #a6adbb;
+  --accent: #4cc9f0;
+  --accent2: #b5179e;
+  --band: #2a9d8f;
+  --band2: #e9c46a;
+}
+html, body { margin: 0; padding: 0; background: var(--bg); color: var(--fg); font: 14px/1.4 system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Arial; }
+header { padding: 12px 16px; border-bottom: 1px solid #222; }
+h1 { margin: 0 0 8px; font-size: 18px; }
+label { margin-right: 12px; display: inline-flex; gap: 6px; align-items: center; }
+input, select, button { padding: 6px 8px; border-radius: 6px; border: 1px solid #333; background: #0f1216; color: var(--fg); }
+button { cursor: pointer; }
+.controls, .jump { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.jump { margin-top: 8px; }
+
+main { padding: 16px; }
+.player { display: grid; gap: 8px; }
+#player { width: 100%; max-height: 60vh; background: #000; border-radius: 8px; }
+#status { min-height: 20px; color: var(--muted); }
+
+.timeline { margin-top: 16px; }
+.timeline-track { position: relative; height: 24px; background: #111; border: 1px solid #222; border-radius: 6px; overflow: visible; cursor: pointer; }
+.seg { position: absolute; top: 0; height: 100%; background: var(--band); opacity: 0.8; }
+.seg.alt { background: var(--band2); }
+.seg .seg-tip { display: none; position: absolute; left: 50%; transform: translateX(-50%); top: 0; width: 0; height: 0; border-left: 6px solid transparent; border-right: 6px solid transparent; border-bottom: 8px solid var(--accent); pointer-events: none; }
+.seg.active .seg-tip { display: block; }
+.cursor { position: absolute; top: 0; width: 2px; background: var(--accent); height: 100%; opacity: 0.9; pointer-events: none; }
+.timeline-note { margin-top: 6px; color: var(--muted); font-size: 12px; }
+.tooltip { position: absolute; top: -34px; transform: translateX(-50%); background: #0f1216; color: var(--fg); border: 1px solid #333; border-radius: 6px; padding: 4px 6px; font-size: 12px; white-space: nowrap; pointer-events: none; z-index: 5; }
+.dump { max-height: 200px; overflow: auto; background: #0f1216; border: 1px solid #222; padding: 8px; border-radius: 6px; }
+
+.tests { margin-top: 16px; }
+.chip { display: inline-block; padding: 4px 8px; margin: 4px; background: #1b1f26; border: 1px solid #2a2f37; border-radius: 999px; cursor: pointer; }
+.chip:hover { border-color: var(--accent); }

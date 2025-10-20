@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Screenpipe Replay Demo</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Screenpipe Replay Demo</h1>
+      <div class="controls">
+        <label>CDN Domain
+          <input id="cdn" placeholder="dxxxx.cloudfront.net" />
+        </label>
+        <label>Project ID
+          <input id="project" placeholder="uuid" />
+        </label>
+        <button id="loadDays">Load Days</button>
+        <label>Day
+          <select id="daySelect"></select>
+        </label>
+        <button id="loadFrames">Load Frames</button>
+      </div>
+      <div class="jump">
+        <label>Jump to ISO time (UTC)
+          <input id="isoInput" placeholder="2025-10-13T00:00:00Z" />
+        </label>
+        <button id="jumpBtn">Go</button>
+      </div>
+      <details style="margin-top:8px;">
+        <summary>days.json (debug)</summary>
+        <pre id="daysDump" class="dump"></pre>
+      </details>
+    </header>
+
+    <main>
+      <section class="player">
+        <video id="player" controls crossorigin="anonymous"></video>
+        <div id="status"></div>
+      </section>
+
+      <section class="timeline">
+        <div class="timeline-track" id="timeline">
+          <div class="cursor" id="cursor"></div>
+          <div class="tooltip" id="tooltip" style="display:none"></div>
+        </div>
+        <div class="timeline-note">Timeline shows real-world UTC time (蓝/黄条为现实世界时间轴)</div>
+        <div id="currentTime"></div>
+      </section>
+
+      <section class="tests">
+        <h3>Test Points</h3>
+        <div id="testPoints"></div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+  </html>
