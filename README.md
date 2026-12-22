@@ -67,3 +67,7 @@ Notes:
 - Input ISO-8601 UTC (e.g., `2025-10-13T00:00:00Z`).
 - Binary-search over `segments[]` (min/max of frames per file) to locate the covering file.
 - If found, set `<video src>` and seek by ratio of frame index to duration. If not, alert “No coverage at this time”.
+
+## License
+
+This project is licensed under MITNC-1.0 (MIT + NO CLAUDE). See [LICENSE](LICENSE).
